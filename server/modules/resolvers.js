@@ -95,9 +95,6 @@ const resolvers = {
         `${weatherbitUrl}/current?city=peterborough&country=uk&key=${process.env.weatherbit_api_key}`,
         {
           method: 'GET',
-          headers: {
-            'Content-Type': 'application/json',
-          },
         }
       );
       const json = await response.json();
