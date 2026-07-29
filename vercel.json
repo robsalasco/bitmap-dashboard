@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "web",
+  "functions": {
+    "api/**/*.js": {
+      "includeFiles": "lib/{fonts,assets}/**"
+    }
+  },
+  "rewrites": [
+    { "source": "/image/:id", "destination": "/api/image/:id" },
+    { "source": "/preview/:id", "destination": "/api/preview/:id" }
+  ]
+}

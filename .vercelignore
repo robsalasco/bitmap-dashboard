@@ -1,0 +1,4 @@
+# Only api/, lib/ and web/ are needed to run.
+lib/*.test.mjs
+lib/fixtures
+lib/.test-output

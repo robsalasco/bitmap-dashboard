@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>bitmap-dashboard</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        font: 16px/1.6 system-ui, sans-serif;
+        margin: 0;
+        padding: 2rem 1.25rem;
+        max-width: 42rem;
+      }
+      h1 {
+        font-size: 1.25rem;
+        margin: 0 0 0.5rem;
+      }
+      p {
+        margin: 0 0 1.5rem;
+        opacity: 0.75;
+      }
+      dt {
+        font-family: ui-monospace, monospace;
+        font-size: 0.9rem;
+      }
+      dd {
+        margin: 0.25rem 0 1rem;
+        opacity: 0.75;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>bitmap-dashboard</h1>
+    <p>Renders an e-paper dashboard server-side. No browser in the pipeline.</p>
+    <dl>
+      <dt>GET /image/:id</dt>
+      <dd>BMP for the device. 1-bit for the black/white panel. <code>?charge=0-100</code>.</dd>
+      <dt>GET /preview/:id</dt>
+      <dd>The same pixels, unrotated and uncached, for checking layout.</dd>
+    </dl>
+    <p><code>:id</code> is one of <code>one</code>, <code>word</code>, <code>artbw</code>, <code>art</code>.</p>
+  </body>
+</html>
