@@ -18,7 +18,7 @@ export default async function handler(req, res) {
     // the Express version used. The TTL stays below the device's poll interval
     // so every poll still gets a freshly rendered image.
     res.setHeader('Content-Type', 'image/bmp');
-    res.setHeader('Cache-Control', `public, s-maxage=${CACHE_SECONDS}`);
+    res.setHeader('Cache-Control', `public, s-maxage=${config.cacheSeconds ?? CACHE_SECONDS}`);
 
     return res.status(200).send(bmp);
   } catch (error) {
