@@ -54,6 +54,11 @@ static bool fetchImage() {
     http.end();
     return false;
   }
+  if (http.getSize() != (int)(BMP_HEADER + sizeof(img))) {
+    Serial.println("unexpected size");
+    http.end();
+    return false;
+  }
   WiFiClient* s = http.getStreamPtr();
   uint8_t hdr[BMP_HEADER];
   bool ok = readFully(s, hdr, BMP_HEADER) && hdr[0] == 'B' && hdr[1] == 'M' &&
