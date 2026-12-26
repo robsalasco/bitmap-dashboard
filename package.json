@@ -7,7 +7,7 @@
     "dev:local": "node scripts/serve.mjs",
     "vercel-build": "node scripts/copy-wasm.mjs",
     "deploy": "vercel deploy --prod",
-    "test": "node lib/bmp.test.mjs && node lib/bmp1.test.mjs && node lib/dither.test.mjs && node lib/entities.test.mjs && node lib/word.test.mjs"
+    "test": "node lib/bmp.test.mjs && node lib/bmp1.test.mjs && node lib/dither.test.mjs && node lib/entities.test.mjs && node lib/word.test.mjs && node lib/data/openmeteo.test.mjs && node lib/data/rss.test.mjs"
   },
   "keywords": [],
   "author": "",
